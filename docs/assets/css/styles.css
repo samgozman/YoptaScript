@@ -397,3 +397,49 @@ textarea {
         width: 96.8vw;
     }
 }
+
+/* Recurred ad (download section) */
+.recurred-ad {
+    max-width: 460px;
+    margin: 40px auto 0;
+    padding: 16px 18px 18px;
+    border: 1px solid rgba(66, 220, 163, 0.35);
+    border-radius: 14px;
+    background-color: rgba(0, 0, 0, 0.6);
+    text-align: left;
+}
+.recurred-ad[hidden] {
+    display: none;
+}
+.recurred-ad-label {
+    display: block;
+    margin-bottom: 10px;
+    font-size: 12px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: rgba(255, 255, 255, 0.5);
+}
+.recurred-ad-body {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    color: white;
+}
+.recurred-ad-body:hover,
+.recurred-ad-body:focus {
+    color: white;
+}
+.recurred-ad-body img {
+    flex: none;
+    width: 64px;
+    height: 64px;
+    border-radius: 14px;
+}
+.recurred-ad-text {
+    font-size: 15px;
+    line-height: 1.45;
+}
+.recurred-ad-btn {
+    display: block;
+    margin-top: 14px;
+}
