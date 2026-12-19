@@ -231,6 +231,19 @@
             и встроить в любой html документ.
           </p>
           <a href="https://github.com/samgozman/YoptaScript/releases" class="btn btn-default btn-lg">Страница скачивания</a><br>
+          <!-- Recurred ad: hidden by default, shown only on iPhone, iPad and Mac -->
+          <div id="recurred-ad" class="recurred-ad" hidden>
+            <span class="recurred-ad-label">Реклама от автора YoptaScript</span>
+            <a class="recurred-ad-body" href="https://apps.apple.com/app/apple-store/id6783705092?pt=129042193&amp;ct=yoptascript&amp;mt=8" target="_blank" rel="noopener" data-umami-event="recurred-ad">
+              <img src="assets/img/recurred-icon.png" alt="Recurred" width="64" height="64">
+              <span class="recurred-ad-text">
+                <strong>Recurred</strong> — следит, куда уходят бабки.<br>
+                Все подписки и счета на районе, напомнит до списания.<br>
+                Бесплатно, без регистрации и смс.
+              </span>
+            </a>
+            <a class="btn btn-default recurred-ad-btn" href="https://apps.apple.com/app/apple-store/id6783705092?pt=129042193&amp;ct=yoptascript&amp;mt=8" target="_blank" rel="noopener" data-umami-event="recurred-ad-button"><i class="fa fa-apple fa-fw"></i> Скачать в App Store</a>
+          </div>
         </div>
       </div>
     </section>
@@ -309,5 +322,14 @@
     <script src="https://cdn.jsdelivr.net/npm/yopta/dist/yopta.min.js"></script>
     <script src="./assets/js/script.js"></script>
     <script src="./assets/js/converter.js"></script>
+    <script>
+      (function () {
+        var ua = navigator.userAgent;
+        // iPadOS Safari reports "Macintosh"; it is still an Apple device, so both count.
+        if (/iPhone|iPad|iPod|Macintosh/.test(ua) && !/Android/.test(ua)) {
+          document.getElementById('recurred-ad').hidden = false;
+        }
+      })();
+    </script>
   </body>
 </html>
