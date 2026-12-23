@@ -94,6 +94,12 @@ npm install yopta
 
 **[Pong-YoptaScript](https://github.com/grushan/Pong-YoptaScript) ([Demo](https://yopta-pong.herokuapp.com))**
 
+### Magnum Opus - сайт студии минимализма «Тишина»
+
+Лучший дизайн, когда-либо созданный человечеством. Вся клиентская логика сайта написана на YoptaScript. Хороший пример использования языка на настоящем сайте: см. [studio.yopta](https://github.com/Marcellapng/magnum.opus/blob/main/src/studio.yopta). Осторожно, на странице есть вспышки и резкие движения!
+
+**[magnum.opus](https://github.com/Marcellapng/magnum.opus) ([Demo](https://marcella.solutions/magnum-opus))**
+
 ### md-prettify - расширение VS Code превращающее ваш нечеткий код в YoptaScript
 
 Просто установите расширение и в настройках VS Code поставьте
